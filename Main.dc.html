@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AJAYPALSA DEMO WEBSITE</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&amp;family=Hind:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{text-decoration:none}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="font-family: 'Hind', system-ui, sans-serif; color: #1d2128; background: #f6f5f1; line-height: 1.55">
+
+<svg width="0" height="0" style="position: absolute" aria-hidden="true">
+<symbol id="ic-clothing" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M40 20 L20 34 L31 54 L42 47 V100 H78 V47 L89 54 L100 34 L80 20 C76 32 44 32 40 20 Z"></path></symbol>
+<symbol id="ic-restaurant" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="60" r="30"></circle><circle cx="60" cy="60" r="19"></circle><path d="M14 22 V48 M22 22 V48 M30 22 V48 M14 48 Q22 58 30 48 M22 56 V98"></path><path d="M106 22 C96 32 96 52 106 60 V98 M106 22 V60"></path></symbol>
+<symbol id="ic-kirana" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="24" y="42" width="72" height="58" rx="8"></rect><path d="M42 42 V34 A18 18 0 0 1 78 34 V42"></path><path d="M44 66 Q60 80 76 66"></path></symbol>
+<symbol id="ic-salon" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="36" cy="92" r="13"></circle><circle cx="84" cy="92" r="13"></circle><path d="M44 82 L86 18 M76 82 L34 18"></path></symbol>
+<symbol id="ic-mithai" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="92" rx="44" ry="11"></ellipse><circle cx="60" cy="56" r="28"></circle><circle cx="50" cy="48" r="2" fill="currentColor"></circle><circle cx="66" cy="46" r="2" fill="currentColor"></circle><circle cx="58" cy="62" r="2" fill="currentColor"></circle><circle cx="72" cy="64" r="2" fill="currentColor"></circle><circle cx="46" cy="64" r="2" fill="currentColor"></circle></symbol>
+<symbol id="ic-coaching" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M60 32 C48 22 28 22 14 28 V90 C28 84 48 84 60 94 Z"></path><path d="M60 32 C72 22 92 22 106 28 V90 C92 84 72 84 60 94 Z"></path><path d="M26 44 C34 42 42 43 50 46 M26 58 C34 56 42 57 50 60 M70 46 C78 43 86 42 94 44 M70 60 C78 57 86 56 94 58"></path></symbol>
+<symbol id="ic-gym" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 46 V74 M30 34 V86 M90 34 V86 M104 46 V74 M30 60 H90"></path></symbol>
+</svg>
+
+<div style="position: sticky; top: 0; z-index: 20; background: #0f1115; color: #ffffff; border-bottom: 3px solid #ffb703">
+<div style="max-width: 1120px; margin: 0 auto; padding: 14px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px">
+<div style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 24px; letter-spacing: 0.08em; line-height: 1.1">AJAYPALSA DEMO WEBSITE</div>
+<sc-if value="{{ isDemo }}" hint-placeholder-val="{{ false }}">
+<button onClick="{{ goHome }}" style="background: transparent; color: #ffffff; border: 1.5px solid #ffffff; border-radius: 8px; font-size: 15px; font-weight: 600; padding: 10px 16px; min-height: 44px; cursor: pointer">Saari categories dekho</button>
+</sc-if>
+</div>
+</div>
+
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+<div>
+
+<div style="background: #f6f5f1">
+<div style="max-width: 1120px; margin: 0 auto; padding: 64px 24px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8a5a00">Dukan ke liye website ke demo</div>
+<h1 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 54px; line-height: 1.05; max-width: 760px; text-wrap: balance; color: #0f1115">Apni dukan ki category chuno. Apni website ka demo dekho.</h1>
+<p style="margin: 0; font-size: 20px; max-width: 640px; color: #4a515c">Neeche se apni dukan ka type chuno. Aapko usi type ki website kaise dikhegi, wo turant dikh jayega.</p>
+</div>
+</div>
+
+<div style="background: #f6f5f1">
+<div style="max-width: 1120px; margin: 0 auto; padding: 24px 24px 56px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px">
+
+<button onClick="{{ openClothing }}" style="flex: 1 1 250px; min-width: 0; text-align: left; background: #ffffff; border: 1px solid #e1ded4; border-radius: 14px; padding: 20px; cursor: pointer; display: flex; flex-direction: column; gap: 12px; color: #1d2128">
+<div style="width: 64px; height: 64px; border-radius: 14px; background: #2b2a55; display: flex; align-items: center; justify-content: center"><svg width="40" height="40" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-clothing"></use></svg></div>
+<div style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.1">Clothing</div>
+<div style="color: #4a515c; font-size: 16px">Kapde aur fashion ki dukan</div>
+<div style="font-weight: 600; color: #2b2a55">Demo dekho</div>
+</button>
+
+<button onClick="{{ openRestaurant }}" style="flex: 1 1 250px; min-width: 0; text-align: left; background: #ffffff; border: 1px solid #e1ded4; border-radius: 14px; padding: 20px; cursor: pointer; display: flex; flex-direction: column; gap: 12px; color: #1d2128">
+<div style="width: 64px; height: 64px; border-radius: 14px; background: #7a1f1f; display: flex; align-items: center; justify-content: center"><svg width="40" height="40" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-restaurant"></use></svg></div>
+<div style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.1">Restaurant</div>
+<div style="color: #4a515c; font-size: 16px">Restaurant, dhaba aur cafe</div>
+<div style="font-weight: 600; color: #7a1f1f">Demo dekho</div>
+</button>
+
+<button onClick="{{ openKirana }}" style="flex: 1 1 250px; min-width: 0; text-align: left; background: #ffffff; border: 1px solid #e1ded4; border-radius: 14px; padding: 20px; cursor: pointer; display: flex; flex-direction: column; gap: 12px; color: #1d2128">
+<div style="width: 64px; height: 64px; border-radius: 14px; background: #14482d; display: flex; align-items: center; justify-content: center"><svg width="40" height="40" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-kirana"></use></svg></div>
+<div style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.1">Kirana</div>
+<div style="color: #4a515c; font-size: 16px">Kirana aur general store</div>
+<div style="font-weight: 600; color: #14482d">Demo dekho</div>
+</button>
+
+<button onClick="{{ openSalon }}" style="flex: 1 1 250px; min-width: 0; text-align: left; background: #ffffff; border: 1px solid #e1ded4; border-radius: 14px; padding: 20px; cursor: pointer; display: flex; flex-direction: column; gap: 12px; color: #1d2128">
+<div style="width: 64px; height: 64px; border-radius: 14px; background: #6b2d5c; display: flex; align-items: center; justify-content: center"><svg width="40" height="40" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-salon"></use></svg></div>
+<div style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.1">Salon</div>
+<div style="color: #4a515c; font-size: 16px">Beauty parlour aur gents salon</div>
+<div style="font-weight: 600; color: #6b2d5c">Demo dekho</div>
+</button>
+
+<button onClick="{{ openMithai }}" style="flex: 1 1 250px; min-width: 0; text-align: left; background: #ffffff; border: 1px solid #e1ded4; border-radius: 14px; padding: 20px; cursor: pointer; display: flex; flex-direction: column; gap: 12px; color: #1d2128">
+<div style="width: 64px; height: 64px; border-radius: 14px; background: #a14a0b; display: flex; align-items: center; justify-content: center"><svg width="40" height="40" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-mithai"></use></svg></div>
+<div style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.1">Mithai</div>
+<div style="color: #4a515c; font-size: 16px">Mithai aur namkeen ki dukan</div>
+<div style="font-weight: 600; color: #a14a0b">Demo dekho</div>
+</button>
+
+<button onClick="{{ openCoaching }}" style="flex: 1 1 250px; min-width: 0; text-align: left; background: #ffffff; border: 1px solid #e1ded4; border-radius: 14px; padding: 20px; cursor: pointer; display: flex; flex-direction: column; gap: 12px; color: #1d2128">
+<div style="width: 64px; height: 64px; border-radius: 14px; background: #12446b; display: flex; align-items: center; justify-content: center"><svg width="40" height="40" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-coaching"></use></svg></div>
+<div style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.1">Coaching</div>
+<div style="color: #4a515c; font-size: 16px">Coaching aur tuition classes</div>
+<div style="font-weight: 600; color: #12446b">Demo dekho</div>
+</button>
+
+<button onClick="{{ openGym }}" style="flex: 1 1 250px; min-width: 0; text-align: left; background: #ffffff; border: 1px solid #e1ded4; border-radius: 14px; padding: 20px; cursor: pointer; display: flex; flex-direction: column; gap: 12px; color: #1d2128">
+<div style="width: 64px; height: 64px; border-radius: 14px; background: #1f2a2a; display: flex; align-items: center; justify-content: center"><svg width="40" height="40" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-gym"></use></svg></div>
+<div style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.1">Gym</div>
+<div style="color: #4a515c; font-size: 16px">Gym aur fitness center</div>
+<div style="font-weight: 600; color: #1f2a2a">Demo dekho</div>
+</button>
+
+</div>
+</div>
+
+<div style="background: #ffffff; border-top: 1px solid #e1ded4">
+<div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 34px; text-wrap: balance">Aapki website me kya-kya hoga</h2>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 18px">
+<div>Aapki dukan ka naam, logo aur aapki hi photos</div>
+<div>Saaman, menu ya services ke rate ki list</div>
+<div>WhatsApp par order ya booking ka button</div>
+<div>Pata, samay aur Google Maps ka link</div>
+<div>Mobile par bilkul saaf dikhne wala design</div>
+</div>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 34px; text-wrap: balance">Kaise banti hai</h2>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 18px">
+<div><span style="font-weight: 600">Pehle:</span> Aap dukan ki details aur photos bhejte ho.</div>
+<div><span style="font-weight: 600">Phir:</span> Hum website ka design banakar dikhate hain.</div>
+<div><span style="font-weight: 600">Aakhir me:</span> Aap badlav batate ho aur website live ho jati hai.</div>
+</div>
+</div>
+</div>
+</div>
+
+<div style="background: #0f1115; color: #d5d8de">
+<div style="max-width: 1120px; margin: 0 auto; padding: 32px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 22px; color: #ffffff">Demo pasand aaya?</div>
+<div style="font-size: 17px">Jis number se aapko ye link mila hai, usi par message kijiye. Hum aapki dukan ki website banayenge.</div>
+</div>
+</div>
+
+</div>
+</sc-if>
+
+<sc-if value="{{ isDemo }}" hint-placeholder-val="{{ false }}">
+<div>
+
+<div style="background: #fff4d6; color: #5c4300; font-size: 15px; padding: 10px 24px; text-align: center">Ye {{ cat.label }} ki demo website hai. Naam, rate, photos aur number aapki dukan ke hisaab se badal jayenge.</div>
+
+<div style="background: #ffffff; border-bottom: 1px solid #e3e1d8">
+<div style="max-width: 1120px; margin: 0 auto; padding: 14px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<div style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 26px; line-height: 1.1">{{ cat.shop }}</div>
+<a href="#contact" style="display: inline-block; font-weight: 600; font-size: 16px; padding: 12px 22px; border-radius: 8px; color: #ffffff; background: {{ cat.primary }}">{{ cat.cta }}</a>
+</div>
+</div>
+
+<div style="background: {{ cat.primary }}; color: #ffffff">
+<div style="max-width: 1120px; margin: 0 auto; padding: 64px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 40px">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: {{ cat.accent }}">{{ cat.tag }}</div>
+<h1 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 52px; line-height: 1.05; text-wrap: balance">{{ cat.headline }}</h1>
+<p style="margin: 0; font-size: 19px; max-width: 560px; opacity: 0.92">{{ cat.sub }}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#contact" style="display: inline-block; font-weight: 600; font-size: 17px; padding: 14px 26px; border-radius: 8px; color: #1b1b14; background: {{ cat.accent }}">{{ cat.cta }}</a>
+<a href="#items" style="display: inline-block; font-weight: 600; font-size: 17px; padding: 12px 24px; border-radius: 8px; color: #ffffff; border: 2px solid #ffffff">{{ cat.listTitle }}</a>
+</div>
+<div style="font-size: 15px; opacity: 0.9">{{ cat.timing }}</div>
+</div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; justify-content: center">
+<div style="width: 300px; max-width: 100%; aspect-ratio: 1 / 1; box-sizing: border-box; border-radius: 28px; background: rgba(255,255,255,0.12); display: flex; align-items: center; justify-content: center">
+<sc-if value="{{ cat.isClothing }}" hint-placeholder-val="{{ false }}"><svg width="55%" height="55%" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-clothing"></use></svg></sc-if>
+<sc-if value="{{ cat.isRestaurant }}" hint-placeholder-val="{{ false }}"><svg width="55%" height="55%" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-restaurant"></use></svg></sc-if>
+<sc-if value="{{ cat.isKirana }}" hint-placeholder-val="{{ false }}"><svg width="55%" height="55%" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-kirana"></use></svg></sc-if>
+<sc-if value="{{ cat.isSalon }}" hint-placeholder-val="{{ false }}"><svg width="55%" height="55%" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-salon"></use></svg></sc-if>
+<sc-if value="{{ cat.isMithai }}" hint-placeholder-val="{{ false }}"><svg width="55%" height="55%" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-mithai"></use></svg></sc-if>
+<sc-if value="{{ cat.isCoaching }}" hint-placeholder-val="{{ false }}"><svg width="55%" height="55%" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-coaching"></use></svg></sc-if>
+<sc-if value="{{ cat.isGym }}" hint-placeholder-val="{{ false }}"><svg width="55%" height="55%" viewBox="0 0 120 120" style="color: #ffffff" aria-hidden="true"><use href="#ic-gym"></use></svg></sc-if>
+</div>
+</div>
+</div>
+</div>
+
+<div style="background: #ffffff">
+<div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 36px; text-wrap: balance; color: {{ cat.primary }}">Ek jhalak</h2>
+<p style="margin: 0; color: #4a515c">Ye drawings hain. Aapki website me aapki asli photos lagengi.</p>
+</div>
+
+<sc-if value="{{ cat.isClothing }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Kurta ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#efeefa"></rect><path d="M120 12 V26 M120 26 L88 36 M120 26 L152 36" stroke="#8b88b8" stroke-width="3" fill="none" stroke-linecap="round"></path><path d="M92 32 L120 42 L148 32 L184 60 L168 86 L156 76 L162 148 H78 L84 76 L72 86 L56 60 Z" fill="#2b2a55"></path><rect x="118" y="42" width="4" height="62" fill="#f2994a"></rect><circle cx="120" cy="56" r="3" fill="#efeefa"></circle><circle cx="120" cy="72" r="3" fill="#efeefa"></circle><circle cx="120" cy="88" r="3" fill="#efeefa"></circle><rect x="78" y="138" width="84" height="10" fill="#f2994a"></rect></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g1 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Jeans ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#efeefa"></rect><path d="M82 18 H158 L166 148 H128 L120 72 L112 148 H74 Z" fill="#3b64b0"></path><rect x="82" y="18" width="76" height="14" fill="#2c4d8f"></rect><path d="M120 32 V72" stroke="#2c4d8f" stroke-width="3"></path><path d="M88 42 Q100 58 112 44" stroke="#f2994a" stroke-width="2.5" stroke-dasharray="5 4" fill="none"></path><path d="M152 42 Q140 58 128 44" stroke="#f2994a" stroke-width="2.5" stroke-dasharray="5 4" fill="none"></path></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g2 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Saree aur dress ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#efeefa"></rect><path d="M104 18 H136 L140 58 L178 148 H62 L100 58 Z" fill="#f2994a"></path><path d="M100 58 H140" stroke="#2b2a55" stroke-width="6"></path><rect x="62" y="132" width="116" height="16" fill="#2b2a55"></rect><circle cx="96" cy="100" r="4" fill="#ffffff" fill-opacity="0.7"></circle><circle cx="124" cy="92" r="4" fill="#ffffff" fill-opacity="0.7"></circle><circle cx="146" cy="112" r="4" fill="#ffffff" fill-opacity="0.7"></circle><circle cx="108" cy="120" r="4" fill="#ffffff" fill-opacity="0.7"></circle></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g3 }}</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ cat.isRestaurant }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Thali ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#fbeeea"></rect><circle cx="120" cy="82" r="64" fill="#e8d6cf"></circle><circle cx="120" cy="82" r="56" fill="#ffffff" stroke="#7a1f1f" stroke-width="3"></circle><circle cx="92" cy="62" r="17" fill="#f2b134"></circle><circle cx="92" cy="62" r="10" fill="#f7cd6b"></circle><circle cx="148" cy="62" r="17" fill="#b5472a"></circle><circle cx="148" cy="62" r="10" fill="#cf6a4b"></circle><circle cx="92" cy="104" r="17" fill="#6f9a3d"></circle><circle cx="92" cy="104" r="10" fill="#8fb85c"></circle><circle cx="148" cy="104" r="17" fill="#e8c46a"></circle><circle cx="148" cy="104" r="10" fill="#f3dd9b"></circle><circle cx="120" cy="84" r="14" fill="#fff6e0" stroke="#d9c9a3" stroke-width="2"></circle></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g1 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Chai ke cup ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#fbeeea"></rect><ellipse cx="120" cy="136" rx="60" ry="10" fill="#e8d3cc"></ellipse><path d="M82 72 H158 L150 126 Q148 136 138 136 H102 Q92 136 90 126 Z" fill="#7a1f1f"></path><path d="M158 84 Q184 84 182 106 Q180 124 152 120" stroke="#7a1f1f" stroke-width="8" fill="none"></path><ellipse cx="120" cy="72" rx="38" ry="8" fill="#c9854a"></ellipse><path d="M104 56 Q96 44 106 34 Q114 24 106 14 M128 56 Q120 44 130 34 Q138 24 130 14" stroke="#c9a79b" stroke-width="4" fill="none" stroke-linecap="round"></path></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g2 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Biryani handi ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#fbeeea"></rect><ellipse cx="120" cy="146" rx="64" ry="8" fill="#e8d3cc"></ellipse><path d="M62 82 Q62 142 120 142 Q178 142 178 82 Z" fill="#b5472a"></path><rect x="54" y="74" width="132" height="12" rx="6" fill="#7a1f1f"></rect><path d="M78 74 Q78 40 120 40 Q162 40 162 74 Z" fill="#f2b134"></path><circle cx="120" cy="34" r="7" fill="#7a1f1f"></circle><path d="M98 28 Q92 18 100 10 M142 28 Q136 18 144 10" stroke="#c9a79b" stroke-width="4" fill="none" stroke-linecap="round"></path></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g3 }}</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ cat.isKirana }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Sabzi ki tokri ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#eef2e6"></rect><path d="M56 78 H184 L170 142 H70 Z" fill="#c58b3c"></path><path d="M62 98 H178 M66 118 H174" stroke="#9c6a24" stroke-width="3"></path><path d="M62 78 Q120 22 178 78" stroke="#9c6a24" stroke-width="6" fill="none"></path><circle cx="96" cy="70" r="16" fill="#d94a3a"></circle><circle cx="130" cy="66" r="14" fill="#f5b301"></circle><path d="M148 78 L162 46 L172 78 Z" fill="#e8873a"></path><ellipse cx="162" cy="42" rx="7" ry="10" fill="#4f8a3c"></ellipse></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g1 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Daal aur masalon ke dibbe ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#eef2e6"></rect><rect x="26" y="122" width="188" height="8" fill="#9c6a24"></rect><rect x="40" y="52" width="44" height="70" rx="6" fill="#14482d"></rect><rect x="40" y="44" width="44" height="10" rx="3" fill="#f5b301"></rect><rect x="46" y="74" width="32" height="24" fill="#eef2e6"></rect><rect x="98" y="52" width="44" height="70" rx="6" fill="#f5b301"></rect><rect x="98" y="44" width="44" height="10" rx="3" fill="#14482d"></rect><rect x="104" y="74" width="32" height="24" fill="#fffbea"></rect><rect x="156" y="56" width="44" height="66" rx="4" fill="#c9553c"></rect><rect x="162" y="76" width="32" height="24" fill="#fff3ee"></rect></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g2 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Tel ki bottle aur atte ki bori ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#eef2e6"></rect><rect x="68" y="26" width="24" height="12" rx="3" fill="#14482d"></rect><path d="M70 38 H90 V56 Q106 66 106 90 V142 H54 V90 Q54 66 70 56 Z" fill="#f5b301"></path><rect x="58" y="94" width="44" height="32" fill="#ffffff"></rect><path d="M130 72 H192 L198 142 H124 Z" fill="#d9b97a"></path><path d="M138 72 L142 56 H180 L184 72 Z" fill="#c9a15a"></path><rect x="142" y="98" width="40" height="24" fill="#14482d"></rect></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g3 }}</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ cat.isSalon }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Haath ke aaine ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#f8eef5"></rect><path d="M132 106 L156 150" stroke="#6b2d5c" stroke-width="12" stroke-linecap="round"></path><circle cx="116" cy="70" r="46" fill="#f4a6c0" stroke="#6b2d5c" stroke-width="6"></circle><circle cx="116" cy="70" r="35" fill="#fff8fc"></circle><path d="M98 52 L101 61 L110 64 L101 67 L98 76 L95 67 L86 64 L95 61 Z" fill="#f4a6c0"></path></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g1 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Kainchi aur kanghi ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#f8eef5"></rect><path d="M78 20 L138 100 M138 20 L78 100" stroke="#6b2d5c" stroke-width="8" stroke-linecap="round"></path><circle cx="72" cy="120" r="16" fill="none" stroke="#6b2d5c" stroke-width="7"></circle><circle cx="144" cy="120" r="16" fill="none" stroke="#6b2d5c" stroke-width="7"></circle><rect x="170" y="36" width="52" height="16" rx="4" fill="#f4a6c0"></rect><path d="M176 52 V84 M185 52 V84 M194 52 V84 M203 52 V84 M212 52 V84" stroke="#6b2d5c" stroke-width="3" stroke-linecap="round"></path></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g2 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Nail polish ki bottles ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#f8eef5"></rect><rect x="71" y="40" width="14" height="40" rx="3" fill="#2a1224"></rect><rect x="58" y="78" width="40" height="56" rx="8" fill="#d6456b"></rect><rect x="101" y="30" width="14" height="50" rx="3" fill="#2a1224"></rect><rect x="88" y="78" width="40" height="56" rx="8" fill="#6b2d5c" fill-opacity="0"></rect><rect x="101" y="78" width="40" height="56" rx="8" fill="#6b2d5c"></rect><rect x="141" y="40" width="14" height="40" rx="3" fill="#2a1224"></rect><rect x="141" y="78" width="40" height="56" rx="8" fill="#f4a6c0"></rect><rect x="66" y="88" width="8" height="30" rx="4" fill="#ffffff" fill-opacity="0.4"></rect></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g3 }}</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ cat.isMithai }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Laddu ki plate ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#fdf1e3"></rect><ellipse cx="120" cy="126" rx="82" ry="16" fill="#e9d4b8"></ellipse><circle cx="84" cy="106" r="22" fill="#e8932f"></circle><circle cx="120" cy="106" r="22" fill="#e8932f"></circle><circle cx="156" cy="106" r="22" fill="#e8932f"></circle><circle cx="102" cy="76" r="22" fill="#e8932f"></circle><circle cx="138" cy="76" r="22" fill="#e8932f"></circle><circle cx="92" cy="72" r="2.5" fill="#a14a0b"></circle><circle cx="146" cy="70" r="2.5" fill="#a14a0b"></circle><circle cx="78" cy="102" r="2.5" fill="#a14a0b"></circle><circle cx="126" cy="112" r="2.5" fill="#a14a0b"></circle><circle cx="162" cy="104" r="2.5" fill="#a14a0b"></circle><circle cx="112" cy="100" r="2.5" fill="#a14a0b"></circle></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g1 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Barfi ke tukdon ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#fdf1e3"></rect><polygon points="76,64 112,100 76,136 40,100" fill="#ffd166" stroke="#a14a0b" stroke-width="3"></polygon><polygon points="76,80 92,100 76,120 60,100" fill="#ffe39a"></polygon><polygon points="164,64 200,100 164,136 128,100" fill="#c97a3a" stroke="#a14a0b" stroke-width="3"></polygon><polygon points="164,80 180,100 164,120 148,100" fill="#dc9a5e"></polygon><polygon points="120,22 156,58 120,94 84,58" fill="#f4b68a" stroke="#a14a0b" stroke-width="3"></polygon></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g2 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Gift box ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#fdf1e3"></rect><rect x="60" y="76" width="120" height="68" fill="#a14a0b"></rect><rect x="54" y="60" width="132" height="22" fill="#c9631a"></rect><rect x="112" y="60" width="16" height="84" fill="#ffd166"></rect><ellipse cx="102" cy="48" rx="18" ry="11" fill="none" stroke="#ffd166" stroke-width="6"></ellipse><ellipse cx="138" cy="48" rx="18" ry="11" fill="none" stroke="#ffd166" stroke-width="6"></ellipse><circle cx="120" cy="54" r="6" fill="#ffd166"></circle></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g3 }}</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ cat.isCoaching }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Khuli kitaab ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#e9f1f8"></rect><path d="M30 120 C60 108 100 108 120 124 C140 108 180 108 210 120 V134 C180 124 140 124 120 138 C100 124 60 124 30 134 Z" fill="#12446b"></path><path d="M120 52 C100 40 62 40 38 50 V122 C62 112 100 112 120 124 Z" fill="#ffffff" stroke="#12446b" stroke-width="4"></path><path d="M120 52 C140 40 178 40 202 50 V122 C178 112 140 112 120 124 Z" fill="#ffffff" stroke="#12446b" stroke-width="4"></path><path d="M54 68 C70 64 88 66 106 72 M54 84 C70 80 88 82 106 88 M54 100 C70 96 88 98 106 104 M134 72 C152 66 170 64 186 68 M134 88 C152 82 170 80 186 84" stroke="#9bb7cf" stroke-width="3" fill="none" stroke-linecap="round"></path></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g1 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Pencil aur scale ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#e9f1f8"></rect><rect x="34" y="112" width="172" height="26" fill="#ffffff" stroke="#12446b" stroke-width="3"></rect><path d="M52 112 V126 M70 112 V122 M88 112 V126 M106 112 V122 M124 112 V126 M142 112 V122 M160 112 V126 M178 112 V122 M196 112 V126" stroke="#12446b" stroke-width="2.5"></path><g transform="rotate(-18 120 66)"><rect x="42" y="56" width="126" height="20" fill="#ffbf47"></rect><rect x="30" y="56" width="14" height="20" rx="3" fill="#e07a7a"></rect><rect x="44" y="56" width="8" height="20" fill="#12446b"></rect><polygon points="168,56 196,66 168,76" fill="#f1d7a8"></polygon><polygon points="186,62 196,66 186,70" fill="#12446b"></polygon></g></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g2 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Blackboard ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#e9f1f8"></rect><rect x="30" y="24" width="180" height="102" rx="6" fill="#1f5a45" stroke="#c58b3c" stroke-width="8"></rect><text x="120" y="82" text-anchor="middle" font-size="26" font-family="'Baloo 2', sans-serif" fill="#ffffff">a² + b² = c²</text><path d="M62 104 H150" stroke="#ffffff" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"></path><rect x="30" y="126" width="180" height="8" fill="#c58b3c"></rect></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g3 }}</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ cat.isGym }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Dumbbell ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#f1f1ee"></rect><rect x="66" y="74" width="108" height="12" fill="#8a9494"></rect><rect x="46" y="48" width="18" height="64" rx="4" fill="#1f2a2a"></rect><rect x="30" y="60" width="14" height="40" rx="3" fill="#1f2a2a"></rect><rect x="176" y="48" width="18" height="64" rx="4" fill="#1f2a2a"></rect><rect x="196" y="60" width="14" height="40" rx="3" fill="#1f2a2a"></rect><rect x="104" y="70" width="32" height="20" rx="3" fill="#ff6a3d"></rect></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g1 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Kettlebell ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#f1f1ee"></rect><path d="M92 62 V48 Q92 26 120 26 Q148 26 148 48 V62" stroke="#1f2a2a" stroke-width="12" fill="none" stroke-linecap="round"></path><circle cx="120" cy="104" r="46" fill="#1f2a2a"></circle><circle cx="104" cy="88" r="8" fill="#3a4a4a"></circle><rect x="98" y="108" width="44" height="16" rx="3" fill="#ff6a3d"></rect></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g2 }}</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: {{ cat.soft }}; border-radius: 12px; overflow: hidden">
+<svg viewBox="0 0 240 160" role="img" aria-label="Protein shaker bottle ki drawing" style="display: block; width: 100%; height: auto"><rect width="240" height="160" fill="#f1f1ee"></rect><rect x="106" y="22" width="28" height="16" rx="4" fill="#1f2a2a"></rect><rect x="74" y="36" width="92" height="22" rx="8" fill="#1f2a2a"></rect><rect x="80" y="54" width="80" height="92" rx="12" fill="#ff6a3d"></rect><rect x="92" y="84" width="56" height="38" rx="6" fill="#f1f1ee"></rect><path d="M124 90 L112 108 H122 L116 118 L132 98 H122 Z" fill="#1f2a2a"></path></svg>
+<div style="padding: 12px 16px; font-weight: 600; font-size: 17px">{{ cat.g3 }}</div>
+</div>
+</div>
+</sc-if>
+
+</div>
+</div>
+
+<div id="items" style="background: {{ cat.soft }}">
+<div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 36px; text-wrap: balance; color: {{ cat.primary }}">{{ cat.listTitle }}</h2>
+<p style="margin: 0; color: #4a515c">Ye sample rate hain. Asli rate dukan ke hisaab se aayenge.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<sc-for list="{{ cat.items }}" as="item" hint-placeholder-count="6">
+<div style="flex: 1 1 320px; min-width: 0; background: #ffffff; border: 1px solid #e3e1d8; border-radius: 12px; padding: 20px; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<div style="min-width: 0">
+<div style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.2">{{ item.name }}</div>
+<div style="color: #4a515c; font-size: 16px">{{ item.desc }}</div>
+</div>
+<div style="font-weight: 600; font-size: 20px; white-space: nowrap; color: {{ cat.primary }}">{{ item.price }}</div>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+
+<div style="background: #ffffff">
+<div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px">
+<sc-for list="{{ cat.points }}" as="pt" hint-placeholder-count="3">
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 8px 0">
+<h3 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-size: 22px; font-weight: 700; color: {{ cat.primary }}">{{ pt.title }}</h3>
+<p style="margin: 0; color: #4a515c; font-size: 17px">{{ pt.text }}</p>
+</div>
+</sc-for>
+</div>
+</div>
+
+<div style="background: {{ cat.soft }}">
+<div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 34px; text-wrap: balance; color: {{ cat.primary }}">Hamare baare me</h2>
+<p style="margin: 0; font-size: 18px; color: #2f353e">{{ cat.about }}</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: {{ cat.primary }}; color: #ffffff; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px; align-self: flex-start">
+<div style="font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: {{ cat.accent }}">Abhi ka offer</div>
+<div style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2">{{ cat.offer }}</div>
+</div>
+</div>
+</div>
+
+<div style="background: #ffffff">
+<div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 34px; text-wrap: balance; color: {{ cat.primary }}">Aksar pooche jaane wale sawal</h2>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{ cat.faqs }}" as="faq" hint-placeholder-count="3">
+<div style="padding: 18px 0; border-bottom: 1px solid #e3e1d8">
+<div style="font-weight: 600; font-size: 19px">{{ faq.q }}</div>
+<div style="color: #4a515c; font-size: 17px">{{ faq.a }}</div>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+
+<div style="background: {{ cat.primary }}; color: #ffffff">
+<div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 34px; text-wrap: balance">Aapki {{ cat.label }} ki website me ye sab hoga</h2>
+<p style="margin: 0; opacity: 0.9">Ye jaankari aapki dukan ke hisaab se website me lagayi jayegi.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 40px">
+<sc-for list="{{ cat.checklist }}" as="ci" hint-placeholder-count="6">
+<div style="flex: 1 1 320px; min-width: 0; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.25); font-size: 18px">{{ ci.text }}</div>
+</sc-for>
+</div>
+</div>
+</div>
+
+<div id="contact" style="background: {{ cat.soft }}">
+<div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 700; font-size: 34px; text-wrap: balance; color: {{ cat.primary }}">Humse milo ya message karo</h2>
+<div style="display: flex; flex-direction: column; gap: 4px; font-size: 18px">
+<div><span style="font-weight: 600">Pata:</span> {{ cat.address }}</div>
+<div><span style="font-weight: 600">Samay:</span> {{ cat.timing }}</div>
+<div><span style="font-weight: 600">Phone / WhatsApp:</span> 98XXX XXXXX</div>
+<div><span style="font-weight: 600">Payment:</span> {{ cat.payment }}</div>
+<div><span style="font-weight: 600">Seva:</span> {{ cat.area }}</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#contact" style="display: inline-block; font-weight: 600; font-size: 17px; padding: 14px 26px; border-radius: 8px; color: #ffffff; background: {{ cat.primary }}">{{ cat.cta }}</a>
+</div>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; min-height: 240px; box-sizing: border-box; background: #ffffff; border: 1px dashed #b5b2a6; border-radius: 12px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; color: #4a515c; font-size: 17px">Yahan dukan ka Google Maps link judega</div>
+</div>
+</div>
+
+<div style="background: #0f1115; color: #d5d8de">
+<div style="max-width: 1120px; margin: 0 auto; padding: 28px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px">
+<div style="font-size: 17px">Aapki dukan ki website bhi bilkul aisi hi banegi.</div>
+<button onClick="{{ goHome }}" style="background: #ffb703; color: #1b1b14; border: 0; border-radius: 8px; font-size: 16px; font-weight: 600; padding: 12px 20px; min-height: 44px; cursor: pointer">Dusri category dekho</button>
+</div>
+</div>
+
+</div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2400}}'>
+class Component extends DCLogic {
+renderVals() {
+const view = (this.state && this.state.view) || 'home';
+const it = (name, desc, price) => ({ name, desc, price });
+const pt = (title, text) => ({ title, text });
+const data = {
+clothing: {
+label: 'Clothing store', shop: 'Style House Fashion', tag: 'Naye fashion, sahi daam',
+headline: 'Har mauke ke liye naye kapde.',
+sub: 'Kurta, jeans, saree aur bachon ke kapde. Photo dekho, WhatsApp par catalogue mangao aur dukan se le jao.',
+primary: '#2b2a55', accent: '#f2994a', soft: '#efeefa',
+listTitle: 'Naya collection', cta: 'WhatsApp par catalogue mangao',
+timing: 'Subah 10 se raat 9 baje, har din', address: 'Shop no. 7, Gandhi Market, Aapka Sheher',
+items: [
+it('Cotton kurta', 'Roz pehenne ke liye, S se XXL', '₹899'),
+it('Denim jeans', 'Slim aur regular fit', '₹1,299'),
+it('Printed saree', 'Halki aur aaramdayak', '₹1,599'),
+it('Bachon ka set', 'Shirt aur pant, 2 se 10 saal', '₹599'),
+it('Round neck t-shirt', 'Kai rang me', '₹499'),
+it('Shaadi ka kurta set', 'Tyohaar aur function ke liye', '₹2,499')
+],
+points: [
+pt('Har hafte naya stock', 'Naye design aate rehte hain, to hamesha kuch naya milega.'),
+pt('Size aur badlav', 'Size na aaye to aasani se badal sakte ho.'),
+pt('Tyohaar ka collection', 'Diwali, Eid aur shaadi ke liye khaas kapde.')
+]
+},
+restaurant: {
+label: 'Restaurant', shop: 'Spice Garden Restaurant', tag: 'Ghar jaisa swaad',
+headline: 'Garam khana, taaza swaad.',
+sub: 'Family ke saath baithkar khao ya ghar par mangao. Poora menu neeche dekho.',
+primary: '#7a1f1f', accent: '#f2b134', soft: '#fbeeea',
+listTitle: 'Hamara menu', cta: 'Table book karo',
+timing: 'Subah 11 se raat 11 baje, har din', address: 'Station Road, Aapka Sheher',
+items: [
+it('Paneer butter masala', 'Makhani gravy me naram paneer', '₹240'),
+it('Dal makhani', 'Dhimi aanch par pakki daal', '₹190'),
+it('Veg biryani', 'Raita ke saath', '₹210'),
+it('Butter naan', 'Tandoor se garam', '₹35'),
+it('Masala chai', 'Adrak elaichi wali', '₹25'),
+it('Gulab jamun', '2 piece', '₹60')
+],
+points: [
+pt('Taaza banta hai', 'Har order aapke saamne garam taiyar hota hai.'),
+pt('Family ke liye jagah', 'Bada hall aur bachon ke liye alag seating.'),
+pt('Ghar par delivery', 'Aas-paas ke ilake me delivery ki suvidha.')
+]
+},
+kirana: {
+label: 'Kirana store', shop: 'Sharma Kirana Store', tag: 'Ghar ke paas, bharose ka kirana',
+headline: 'Roz ka saaman, seedha aapke ghar.',
+sub: 'Atta, daal, tel, masale, chai-chini aur ghar ki har zaroorat. Apni list WhatsApp par bhejo, hum pack karke ghar pahunchayenge.',
+primary: '#14482d', accent: '#f5b301', soft: '#eef2e6',
+listTitle: 'Aaj ke rate', cta: 'WhatsApp par list bhejo',
+timing: 'Subah 8 se raat 9 baje, har din', address: 'Shop no. 12, Main Market, Aapka Sheher',
+items: [
+it('Chakki atta', '5 kg pack', '₹245'),
+it('Arhar daal', '1 kg', '₹165'),
+it('Basmati chawal', '1 kg', '₹120'),
+it('Sarson ka tel', '1 litre', '₹155'),
+it('Chini', '1 kg', '₹48'),
+it('Chai patti', '250 g', '₹115')
+],
+points: [
+pt('List bhejo', 'Jo saaman chahiye uski list WhatsApp par bhej do.'),
+pt('Sahi tol, sahi rate', 'Taaza stock aur saaf hisaab.'),
+pt('Ghar tak delivery', 'Mohalle me ghar tak saaman pahunchta hai.')
+]
+},
+salon: {
+label: 'Salon', shop: 'Glow Beauty Salon', tag: 'Aapka style, hamari zimmedari',
+headline: 'Naya look, bina intezaar.',
+sub: 'Ladies aur gents dono ke liye. Appointment lo aur time par aao.',
+primary: '#6b2d5c', accent: '#f4a6c0', soft: '#f8eef5',
+listTitle: 'Hamari services', cta: 'Appointment book karo',
+timing: 'Subah 10 se raat 8 baje, Mangalvaar band', address: 'First floor, City Plaza, Aapka Sheher',
+items: [
+it('Haircut', 'Ladies aur gents', '₹150'),
+it('Facial', 'Glow ke liye deep cleaning', '₹600'),
+it('Hair spa', 'Naram aur chamakdar baal', '₹800'),
+it('Threading', 'Eyebrow aur upper lip', '₹50'),
+it('Manicure', 'Haath ki poori safai', '₹400'),
+it('Bridal makeup', 'Trial ke saath', '₹5,000')
+],
+points: [
+pt('Appointment par samay', 'Pehle se book karo aur line me intezaar mat karo.'),
+pt('Saaf aur surakshit', 'Har customer ke liye saaf tools.'),
+pt('Dulhan ke package', 'Shaadi ke din ka poora makeup aur hair style.')
+]
+},
+mithai: {
+label: 'Mithai ki dukan', shop: 'Mithaas Sweets', tag: 'Tyohaar ki har khushi',
+headline: 'Taazi mithai, seedha dukan se.',
+sub: 'Roz taaza bani mithai aur namkeen. Tyohaar aur shaadi ke bade order bhi liye jaate hain.',
+primary: '#a14a0b', accent: '#ffd166', soft: '#fdf1e3',
+listTitle: 'Hamari mithai', cta: 'Order karo',
+timing: 'Subah 8 se raat 10 baje, har din', address: 'Chowk Bazaar, Aapka Sheher',
+items: [
+it('Kaju katli', 'Per kilo', '₹900'),
+it('Gulab jamun', 'Per kilo', '₹400'),
+it('Rasgulla', 'Per kilo', '₹360'),
+it('Besan laddu', 'Per kilo', '₹480'),
+it('Samosa', 'Garam, 1 piece', '₹15'),
+it('Gift box', 'Tyohaar ke liye, 500 g', '₹550')
+],
+points: [
+pt('Roz taaza', 'Subah ki bani mithai shaam tak bik jaati hai.'),
+pt('Bade order', 'Shaadi aur party ke liye pehle se order lo.'),
+pt('Gift packing', 'Tyohaar par sundar dibbe me packing.')
+]
+},
+coaching: {
+label: 'Coaching center', shop: 'Gyan Deep Coaching Classes', tag: 'Padhai me sahi disha',
+headline: 'Kamzor concept ko bana do apni taakat.',
+sub: 'Chhote batch, roz ka test aur har bachche par dhyan. Pehle free demo class lo.',
+primary: '#12446b', accent: '#ffbf47', soft: '#e9f1f8',
+listTitle: 'Hamare course', cta: 'Free demo class book karo',
+timing: 'Subah 7 se shaam 7 baje, Somvaar se Shanivaar', address: 'Near Bus Stand, Aapka Sheher',
+items: [
+it('Class 6 se 8', 'Maths aur Science', '₹800/mahina'),
+it('Class 9 aur 10', 'Board ki taiyari', '₹1,200/mahina'),
+it('Class 11 aur 12 Science', 'Physics, Chemistry, Maths', '₹1,800/mahina'),
+it('Spoken English', 'Bolna seekho aasani se', '₹700/mahina'),
+it('Computer basics', 'Typing, MS Office, internet', '₹600/mahina'),
+it('Competitive exam', 'Maths aur reasoning', '₹1,500/mahina')
+],
+points: [
+pt('Chhote batch', 'Kam bachche, taaki har bachche par dhyan de sakein.'),
+pt('Hafte ka test', 'Har hafte test aur doubt class.'),
+pt('Parents ko report', 'Har mahine progress ki jaankari.')
+]
+},
+gym: {
+label: 'Gym', shop: 'Iron Core Fitness', tag: 'Fit raho, mast raho',
+headline: 'Aaj se shuru karo apna fitness safar.',
+sub: 'Naye machines, trainer ki madad aur subah se raat tak khula. Pehle free trial lo.',
+primary: '#1f2a2a', accent: '#ff6a3d', soft: '#f1f1ee',
+listTitle: 'Membership plans', cta: 'Free trial book karo',
+timing: 'Subah 5 se raat 10 baje, har din', address: 'Ring Road, Aapka Sheher',
+items: [
+it('1 mahina', 'Gym ka poora access', '₹800'),
+it('3 mahine', 'Bachat ke saath', '₹2,100'),
+it('1 saal', 'Sabse achha plan', '₹6,500'),
+it('Personal training', 'Apne trainer ke saath', '₹3,000/mahina'),
+it('Zumba batch', 'Subah aur shaam', '₹900/mahina'),
+it('Diet plan', 'Aapke goal ke hisaab se', '₹500')
+],
+points: [
+pt('Naye machines', 'Saaf aur achhi halat ke equipment.'),
+pt('Trainer ki madad', 'Sahi tarike se exercise seekho.'),
+pt('Lamba samay', 'Subah 5 baje se raat 10 baje tak khula.')
+]
+}
+};
+const faq = (q, a) => ({ q, a });
+const chk = (list) => list.map((text) => ({ text }));
+const extra = {
+clothing: {
+g1: 'Kurta', g2: 'Jeans', g3: 'Saree aur dress',
+about: 'Style House Fashion me parivaar ke har sadasya ke liye kapde milte hain. Hum aise kapde rakhte hain jo achhe dikhein, sahi daam me milein aur der tak chalein.',
+offer: 'Diwali offer: ₹2,000 se upar ki kharidari par 10% chhoot.',
+faqs: [
+faq('Kya size badal sakte hain?', 'Haan, bill ke saath 7 din ke andar size badal sakte hain.'),
+faq('Catalogue kaise milega?', 'WhatsApp par message karo, hum naye collection ki photos bhej denge.'),
+faq('Payment kaise karein?', 'UPI, card aur cash teeno chalte hain.')
+],
+checklist: chk(['Naye collection ki photos', 'Size aur rate ki list', 'Badlav (exchange) ke niyam', 'Tyohaar ke offers', 'WhatsApp catalogue ka button', 'Dukan ka pata aur Google Maps']),
+payment: 'UPI, card aur cash', area: 'Dukan par aakar ya WhatsApp par order'
+},
+restaurant: {
+g1: 'Thali', g2: 'Chai', g3: 'Biryani handi',
+about: 'Spice Garden me ghar jaisa khana garam aur taaza milta hai. Parivaar ke saath baithne ke liye bada hall hai, aur ghar par mangane ki suvidha bhi hai.',
+offer: 'Family combo: 4 logon ka khana ₹799 me.',
+faqs: [
+faq('Kya table pehle se book kar sakte hain?', 'Haan, call ya WhatsApp par table book kar sakte hain.'),
+faq('Kya ghar par delivery hoti hai?', 'Haan, aas-paas ke ilake me delivery hoti hai.'),
+faq('Kya vegetarian khana milta hai?', 'Menu me bahut se vegetarian aur Jain options hain.')
+],
+checklist: chk(['Poora menu aur rate', 'Khaane ki photos', 'Table booking ka button', 'Home delivery ka area', 'Khulne aur band hone ka samay', 'Google Maps ka link']),
+payment: 'UPI, card aur cash', area: 'Dine-in aur aas-paas delivery'
+},
+kirana: {
+g1: 'Taaza sabzi aur phal', g2: 'Daal aur masale', g3: 'Tel aur atta',
+about: 'Sharma Kirana Store aapke mohalle ki dukan hai. Roz ki zaroorat ka saaman sahi tol aur sahi rate par milta hai, aur ghar tak bhi pahunchta hai.',
+offer: 'Mahine ka saaman ek saath mangao, delivery free.',
+faqs: [
+faq('Delivery kitni der me hoti hai?', 'Aam taur par list bhejne ke 1 se 2 ghante me.'),
+faq('Kya kam order par bhi delivery hoti hai?', 'Haan, par chhote order par thoda delivery charge lag sakta hai.'),
+faq('Kya cash on delivery hai?', 'Haan, cash aur UPI dono chalte hain.')
+],
+checklist: chk(['Saaman ki rate list', 'Category ke hisaab se saaman', 'WhatsApp par list bhejne ka button', 'Delivery ka area aur samay', 'Mahine ke saaman ke offers', 'Dukan ka pata aur Google Maps']),
+payment: 'UPI aur cash', area: 'Mohalle aur aas-paas ke ilake me delivery'
+},
+salon: {
+g1: 'Hair aur beauty', g2: 'Kainchi aur kanghi', g3: 'Nail polish',
+about: 'Glow Beauty Salon me ladies aur gents dono ke liye hair, skin aur makeup ki services milti hain. Har customer ke liye saaf tools aur samay par appointment.',
+offer: 'Pehli baar aane par facial par 20% chhoot.',
+faqs: [
+faq('Kya appointment zaroori hai?', 'Zaroori nahi, par pehle se book karne par intezaar nahi karna padta.'),
+faq('Kya bridal makeup ka trial hota hai?', 'Haan, shaadi se pehle trial kiya ja sakta hai.'),
+faq('Ek service me kitna samay lagta hai?', 'Haircut me lagbhag 30 minute aur facial me lagbhag 1 ghanta.')
+],
+checklist: chk(['Services aur rate ki list', 'Pehle aur baad ki photos', 'Appointment book karne ka button', 'Bridal packages', 'Staff aur experience ki jaankari', 'Samay, pata aur Google Maps']),
+payment: 'UPI, card aur cash', area: 'Salon me aakar, bridal ke liye ghar par bhi'
+},
+mithai: {
+g1: 'Laddu', g2: 'Barfi', g3: 'Gift box',
+about: 'Mithaas Sweets me roz taaza mithai aur namkeen banti hai. Tyohaar, shaadi aur party ke bade order bhi liye jaate hain.',
+offer: '5 kg se upar ke order par gift box free.',
+faqs: [
+faq('Bade order ke liye kitne din pehle batana hoga?', 'Bade order ke liye 2 se 3 din pehle batao.'),
+faq('Mithai kitne din chalti hai?', 'Doodh ki mithai 1 se 2 din aur sookhi mithai lagbhag 10 din tak.'),
+faq('Kya gift packing hoti hai?', 'Haan, tyohaar ke liye sundar dibbe me packing hoti hai.')
+],
+checklist: chk(['Mithai ki list aur per kilo rate', 'Mithai ki photos', 'Bade order ka form', 'Tyohaar ke special box', 'Delivery ka area', 'Dukan ka pata aur Google Maps']),
+payment: 'UPI, card aur cash', area: 'Dukan par aur shehar me delivery'
+},
+coaching: {
+g1: 'Kitaabein', g2: 'Pencil aur scale', g3: 'Blackboard',
+about: 'Gyan Deep Coaching Classes me chhote batch me padhai hoti hai, taaki har bachche par dhyan diya ja sake. Hafte ka test aur doubt class bhi hoti hai.',
+offer: 'Pehli class free. Pasand aaye to hi admission lo.',
+faqs: [
+faq('Kya demo class free hai?', 'Haan, pehli class bilkul free hai.'),
+faq('Ek batch me kitne bachche hote hain?', 'Ek batch me zyada se zyada 20 bachche.'),
+faq('Fees kaise bharni hoti hai?', 'Har mahine ki fees UPI ya cash se bhar sakte hain.')
+],
+checklist: chk(['Course aur fees ki list', 'Batch ka samay', 'Teachers ki jaankari', 'Results aur achievements', 'Free demo class ka button', 'Pata aur Google Maps']),
+payment: 'UPI aur cash', area: 'Classroom me aakar'
+},
+gym: {
+g1: 'Dumbbell', g2: 'Kettlebell', g3: 'Protein shaker',
+about: 'Iron Core Fitness me naye machines, free weights aur trainer ki madad milti hai. Subah 5 baje se raat 10 baje tak khula rehta hai.',
+offer: 'Pehla din free trial. 3 mahine ke plan par 1 hafta extra.',
+faqs: [
+faq('Kya free trial milta hai?', 'Haan, pehle din ka trial free hai.'),
+faq('Kya ladies ke liye alag batch hai?', 'Haan, subah aur dopahar ka alag batch hai.'),
+faq('Kya diet plan milta hai?', 'Haan, aapke goal ke hisaab se diet plan banaya jata hai.')
+],
+checklist: chk(['Membership plans aur fees', 'Machines aur equipment ki photos', 'Trainer ki jaankari', 'Batch aur samay', 'Free trial ka button', 'Pata aur Google Maps']),
+payment: 'UPI, card aur cash', area: 'Gym me aakar'
+}
+};
+const ex = extra[view] || extra.kirana;
+const c = data[view];
+const cat = c ? Object.assign({}, c, ex, {
+isClothing: view === 'clothing', isRestaurant: view === 'restaurant', isKirana: view === 'kirana',
+isSalon: view === 'salon', isMithai: view === 'mithai', isCoaching: view === 'coaching', isGym: view === 'gym'
+}) : Object.assign({}, data.kirana, extra.kirana, {
+isClothing: false, isRestaurant: false, isKirana: false, isSalon: false, isMithai: false, isCoaching: false, isGym: false
+});
+const open = (k) => () => {
+this.setState({ view: k });
+try { window.scrollTo(0, 0); } catch (e) {}
+};
+return {
+isHome: !c,
+isDemo: !!c,
+cat,
+goHome: open('home'),
+openClothing: open('clothing'),
+openRestaurant: open('restaurant'),
+openKirana: open('kirana'),
+openSalon: open('salon'),
+openMithai: open('mithai'),
+openCoaching: open('coaching'),
+openGym: open('gym')
+};
+}
+}
+</script>
+</body>
+</html>
